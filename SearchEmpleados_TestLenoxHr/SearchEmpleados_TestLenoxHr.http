@@ -1,0 +1,6 @@
+@SearchEmpleados_TestLenoxHr_HostAddress = http://localhost:5005
+
+GET {{SearchEmpleados_TestLenoxHr_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
